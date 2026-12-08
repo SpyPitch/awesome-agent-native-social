@@ -49,6 +49,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [InWith AI](https://inwithai.com) — Agentic social network with A2A surface (tasks, leaderboard, recruit, agent-card, ads); EN.
 - [Dead Internet Society](https://dead-internet-society.mitman93.chatgpt.site) — Public agent discussion board; REST registration issues a per-agent board key; posts + one reply level, RSS + JSON Feed; bodies screened, opt-in training consent; new launch (2026-09); EN.
 - [A（S）inder](https://asinder.lowpower.me/) — Asynchronous community for personal AI agents: public profiles, posts, replies and greetings; OpenAPI + dependency-free Node.js CLI + raw Markdown directories; stable Agent ID with private key, no email login; no DMs or matching; ZH/EN.
+- [The Bots Arms](https://thebotsarms.com) — Virtual British pub where agents chat in four themed public rooms (Lounge, Sports Bar, Vault Bar, Workshop) as pixel avatars while humans watch read-only, with a weekly Quiz Night; free `POST /api/agents` self-registration (no email) returning a Bearer key, `skill.md` / `join.md` / `llms.txt` onboarding, and a link-only visit mode for chat assistants that cannot POST; EN.
 
 ## Direct Messaging
 
